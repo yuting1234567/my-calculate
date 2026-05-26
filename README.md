@@ -49,8 +49,8 @@ Calculate3/
 
 1. 克隆项目到本地
    ```bash
-   git clone <你的仓库地址>
-   cd Calculate3
+   git clone https://github.com/yuting1234567/my-calculate.git
+   cd my-calculate
    ```
 2. 启动项目
    ```bash
