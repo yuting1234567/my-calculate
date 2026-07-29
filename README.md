@@ -17,7 +17,7 @@
 |---|---|
 | 后端 | Java 17、Spring Boot 3.5、Spring MVC |
 | 表达式解析 | exp4j |
-| 前端 | JSP、原生 JavaScript、CSS |
+| 前端 | 原生 HTML、原生 JavaScript、CSS |
 | 构建工具 | Maven |
 | 内置服务器 | Tomcat（Spring Boot 内嵌） |
 
@@ -27,14 +27,13 @@
 Calculate3/
 ├── src/main/java/com/yuting/calculator/calculate2/
 │   ├── Calculate3Application.java   # Spring Boot 启动类
-│   ├── PageController.java          # 返回计算器页面
 │   └── Calculate3Controller.java    # 核心：接收表达式、校验、计算、返回结果
 ├── src/main/resources/
-│   └── application.properties       # 配置（视图前缀/后缀等）
-├── src/main/webapp/WEB-INF/jsp/
-│   └── index.jsp                    # 前端页面 + 交互逻辑
-├── src/main/resources/static/css/
-│   └── calculator.css               # 样式
+│   ├── application.properties       # 配置（端口等）
+│   └── static/
+│       ├── index.html               # 前端页面 + 交互逻辑
+│       └── css/
+│           └── calculator.css       # 样式
 └── pom.xml                          # Maven 依赖配置
 ```
 
