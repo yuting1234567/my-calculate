@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="/css/calculator.css">
+    <link rel="stylesheet" href="css/calculator.css">
     <title> 全功能计算器 2(键盘)</title>
 </head>
 <body>
@@ -97,7 +97,7 @@
         pending = true;
         const expression = display.innerText;
 
-        fetch('calculate', {
+        fetch('http://localhost:8888/calculate', {
             method: 'POST',
             headers: {'Content-Type': 'application/json'},
             body: JSON.stringify({expression})
